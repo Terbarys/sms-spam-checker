@@ -1,7 +1,7 @@
-# SMS & Email Spam Detection (Pre-flight Checker)
+# SMS & Email Spam Detection
 
 ## Project Overview
-A machine learning web application for detecting spam messages. Helps businesses and marketers check SMS and email campaign drafts before sending to evaluate blocking risks and identify trigger words.
+Machine learning project. Бизнес, маркетинг салаларында хабарландыруларын спамға тексеретін модель.
 
 ## Dataset
 - **Source:** Kaggle — SMS Spam Collection Dataset (5,572 raw messages; 5,169 unique messages after cleaning).
